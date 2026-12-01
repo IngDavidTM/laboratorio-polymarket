@@ -266,6 +266,48 @@
    "end": "2026-11-27",
    "p7": 0.675,
    "yes": false
+  },
+  "3580932": {
+   "category": "geopolitica",
+   "question": "Will Chiang Wan-an win the next Taipei Mayor election?",
+   "end": "2026-11-28",
+   "p7": 0.635,
+   "yes": true
+  },
+  "3580933": {
+   "category": "geopolitica",
+   "question": "Will Puma Shen win the next Taipei Mayor election?",
+   "end": "2026-11-28",
+   "p7": 0.3685,
+   "yes": false
+  },
+  "4906128": {
+   "category": "geopolitica",
+   "question": "US announces end of Iranian blockade by November 30, 2026?",
+   "end": "2026-12-01",
+   "p7": 0.031,
+   "yes": false
+  },
+  "6172746": {
+   "category": "energia",
+   "question": "Will WTI Crude Oil (WTI) hit (HIGH) $160 in November?",
+   "end": "2026-12-01",
+   "p7": 0.0035,
+   "yes": false
+  },
+  "6172747": {
+   "category": "energia",
+   "question": "Will WTI Crude Oil (WTI) hit (HIGH) $150 in November?",
+   "end": "2026-12-01",
+   "p7": 0.0065,
+   "yes": false
+  },
+  "6172748": {
+   "category": "energia",
+   "question": "Will WTI Crude Oil (WTI) hit (HIGH) $140 in November?",
+   "end": "2026-12-01",
+   "p7": 0.0065,
+   "yes": false
   }
  },
  "seen_open": [
@@ -551,25 +593,37 @@
   "7126288",
   "7158208",
   "7276616",
+  "7277464",
+  "7277466",
   "7277632",
+  "7277634",
+  "7277635",
+  "7277654",
   "7277952",
   "7278004",
   "7278006",
   "7287077",
   "7287078",
   "7287079",
+  "7362305",
+  "7362370",
   "920210"
  ],
  "summary": {
   "geopolitica": {
-   "n": 3,
-   "brier": 0.00521408333333333,
-   "brier_base": 0.22222222222222224
+   "n": 6,
+   "brier": 0.047603416666666655,
+   "brier_base": 0.25
   },
   "empresas": {
    "n": 35,
    "brier": 0.1673867071428572,
    "brier_base": 0.24816326530612254
+  },
+  "energia": {
+   "n": 3,
+   "brier": 3.225e-05,
+   "brier_base": 0.0
   }
  }
 }
