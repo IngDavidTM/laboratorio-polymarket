@@ -327,14 +327,6 @@
     "questions": [
      "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
     ]
-   },
-   {
-    "date": "2026-12-05",
-    "jump": -0.13499999999999995,
-    "n_markets": 1,
-    "questions": [
-     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
-    ]
    }
   ],
   "F3-PM4_escalada_GLD": [],
@@ -379,14 +371,6 @@
     "questions": [
      "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
     ]
-   },
-   {
-    "date": "2026-12-05",
-    "jump": -0.13499999999999995,
-    "n_markets": 1,
-    "questions": [
-     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
-    ]
    }
   ],
   "F6-PS2_aranceles_FXI": [
@@ -425,14 +409,6 @@
    {
     "date": "2026-12-03",
     "jump": 0.125,
-    "n_markets": 1,
-    "questions": [
-     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
-    ]
-   },
-   {
-    "date": "2026-12-05",
-    "jump": -0.13499999999999995,
     "n_markets": 1,
     "questions": [
      "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
@@ -537,49 +513,49 @@
    "F6-PS1_aranceles_XLI": {
     "n": 1,
     "weeks": 1,
-    "days": 23,
+    "days": 26,
     "ready": false
    },
    "F6-PS2_aranceles_FXI": {
     "n": 1,
     "weeks": 1,
-    "days": 23,
+    "days": 26,
     "ready": false
    },
    "F6-PS3_recortes_KRE": {
     "n": 0,
     "weeks": 0,
-    "days": 23,
+    "days": 26,
     "ready": false
    },
    "F6-PS4_recortes_ITB": {
     "n": 0,
     "weeks": 0,
-    "days": 23,
+    "days": 26,
     "ready": false
    },
    "F6-PS5_escalada_XLE": {
     "n": 0,
     "weeks": 0,
-    "days": 23,
+    "days": 26,
     "ready": false
    },
    "F6-PS6_escalada_ITA": {
     "n": 0,
     "weeks": 0,
-    "days": 23,
+    "days": 26,
     "ready": false
    },
    "F6-PS7_recesion_XLP": {
     "n": 0,
     "weeks": 0,
-    "days": 23,
+    "days": 26,
     "ready": false
    },
    "F6-PS8_recesion_XLU": {
     "n": 0,
     "weeks": 0,
-    "days": 23,
+    "days": 26,
     "ready": false
    }
   }
