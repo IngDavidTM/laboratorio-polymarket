@@ -97,7 +97,15 @@
     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
    ],
    "logged_at": "2026-12-01T11:05:15.342981+00:00",
-   "outcome": null
+   "outcome": {
+    "entry": "2026-12-02",
+    "exit": "2026-12-08",
+    "ret": -0.018769135769550305,
+    "spy": -0.018415917922169567,
+    "cost": 0.0012,
+    "excess_net": -0.0015532178473807376,
+    "price_source": "yahoo"
+   }
   },
   {
    "code": "F6-PS2_aranceles_FXI",
@@ -110,7 +118,15 @@
     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
    ],
    "logged_at": "2026-12-01T11:05:15.342981+00:00",
-   "outcome": null
+   "outcome": {
+    "entry": "2026-12-02",
+    "exit": "2026-12-08",
+    "ret": -0.008533456246000215,
+    "spy": -0.018415917922169567,
+    "cost": 0.0012,
+    "excess_net": 0.008682461676169352,
+    "price_source": "yahoo"
+   }
   },
   {
    "code": "F6-PS1_aranceles_XLI",
@@ -237,15 +253,15 @@
   },
   "F6-PS1_aranceles_XLI": {
    "signals": 5,
-   "resolved": 1,
-   "mean_excess": 0.029834911764837525,
-   "hit_rate": 1.0
+   "resolved": 2,
+   "mean_excess": 0.014140846958728394,
+   "hit_rate": 0.5
   },
   "F6-PS2_aranceles_FXI": {
    "signals": 5,
-   "resolved": 1,
-   "mean_excess": -0.024843842052232022,
-   "hit_rate": 0.0
+   "resolved": 2,
+   "mean_excess": -0.008080690188031335,
+   "hit_rate": 0.5
   },
   "F6-PS3_recortes_KRE": {
    "signals": 0,
@@ -511,51 +527,51 @@
   "verdicts": {},
   "progress": {
    "F6-PS1_aranceles_XLI": {
-    "n": 1,
+    "n": 2,
     "weeks": 1,
-    "days": 26,
+    "days": 27,
     "ready": false
    },
    "F6-PS2_aranceles_FXI": {
-    "n": 1,
+    "n": 2,
     "weeks": 1,
-    "days": 26,
+    "days": 27,
     "ready": false
    },
    "F6-PS3_recortes_KRE": {
     "n": 0,
     "weeks": 0,
-    "days": 26,
+    "days": 27,
     "ready": false
    },
    "F6-PS4_recortes_ITB": {
     "n": 0,
     "weeks": 0,
-    "days": 26,
+    "days": 27,
     "ready": false
    },
    "F6-PS5_escalada_XLE": {
     "n": 0,
     "weeks": 0,
-    "days": 26,
+    "days": 27,
     "ready": false
    },
    "F6-PS6_escalada_ITA": {
     "n": 0,
     "weeks": 0,
-    "days": 26,
+    "days": 27,
     "ready": false
    },
    "F6-PS7_recesion_XLP": {
     "n": 0,
     "weeks": 0,
-    "days": 26,
+    "days": 27,
     "ready": false
    },
    "F6-PS8_recesion_XLU": {
     "n": 0,
     "weeks": 0,
-    "days": 26,
+    "days": 27,
     "ready": false
    }
   }
