@@ -139,7 +139,15 @@
     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
    ],
    "logged_at": "2026-12-02T17:43:18.344970+00:00",
-   "outcome": null
+   "outcome": {
+    "entry": "2026-12-03",
+    "exit": "2026-12-09",
+    "ret": -0.011260986328125,
+    "spy": -0.01138995480018079,
+    "cost": 0.0012,
+    "excess_net": -0.0010710315279442092,
+    "price_source": "yahoo"
+   }
   },
   {
    "code": "F6-PS2_aranceles_FXI",
@@ -152,7 +160,15 @@
     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
    ],
    "logged_at": "2026-12-02T17:43:18.344970+00:00",
-   "outcome": null
+   "outcome": {
+    "entry": "2026-12-03",
+    "exit": "2026-12-09",
+    "ret": 0.0019205975154281685,
+    "spy": -0.01138995480018079,
+    "cost": 0.0012,
+    "excess_net": 0.01211055231560896,
+    "price_source": "yahoo"
+   }
   },
   {
    "code": "F3-PM3_aranceles_GLD",
@@ -218,6 +234,71 @@
    ],
    "logged_at": "2026-12-05T03:44:33.179130+00:00",
    "outcome": null
+  },
+  {
+   "code": "F3-PM3_aranceles_GLD",
+   "asset": "GLD",
+   "asof": "2026-12-10",
+   "known": "2026-12-10",
+   "jump": 0.10500000000000004,
+   "n_markets": 1,
+   "questions": [
+    "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
+   ],
+   "logged_at": "2026-12-10T10:39:08.666985+00:00",
+   "outcome": null
+  },
+  {
+   "code": "F3-PM4_escalada_GLD",
+   "asset": "GLD",
+   "asof": "2026-12-10",
+   "known": "2026-12-10",
+   "jump": 0.31000000000000005,
+   "n_markets": 1,
+   "questions": [
+    "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+   ],
+   "logged_at": "2026-12-10T10:39:08.666985+00:00",
+   "outcome": null
+  },
+  {
+   "code": "F3-PM5_escalada_USO",
+   "asset": "USO",
+   "asof": "2026-12-10",
+   "known": "2026-12-10",
+   "jump": 0.31000000000000005,
+   "n_markets": 1,
+   "questions": [
+    "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+   ],
+   "logged_at": "2026-12-10T10:39:08.666985+00:00",
+   "outcome": null
+  },
+  {
+   "code": "F6-PS5_escalada_XLE",
+   "asset": "XLE",
+   "asof": "2026-12-10",
+   "known": "2026-12-10",
+   "jump": 0.31000000000000005,
+   "n_markets": 1,
+   "questions": [
+    "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+   ],
+   "logged_at": "2026-12-10T10:39:08.666985+00:00",
+   "outcome": null
+  },
+  {
+   "code": "F6-PS6_escalada_ITA",
+   "asset": "ITA",
+   "asof": "2026-12-10",
+   "known": "2026-12-10",
+   "jump": 0.31000000000000005,
+   "n_markets": 1,
+   "questions": [
+    "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+   ],
+   "logged_at": "2026-12-10T10:39:08.666985+00:00",
+   "outcome": null
   }
  ],
  "summary": {
@@ -234,34 +315,34 @@
    "hit_rate": null
   },
   "F3-PM3_aranceles_GLD": {
-   "signals": 3,
+   "signals": 4,
    "resolved": 2,
    "mean_excess": 0.05116797770404167,
    "hit_rate": 1.0
   },
   "F3-PM4_escalada_GLD": {
-   "signals": 0,
+   "signals": 1,
    "resolved": 0,
    "mean_excess": null,
    "hit_rate": null
   },
   "F3-PM5_escalada_USO": {
-   "signals": 0,
+   "signals": 1,
    "resolved": 0,
    "mean_excess": null,
    "hit_rate": null
   },
   "F6-PS1_aranceles_XLI": {
    "signals": 5,
-   "resolved": 2,
-   "mean_excess": 0.014140846958728394,
-   "hit_rate": 0.5
+   "resolved": 3,
+   "mean_excess": 0.009070220796504193,
+   "hit_rate": 0.3333333333333333
   },
   "F6-PS2_aranceles_FXI": {
    "signals": 5,
-   "resolved": 2,
-   "mean_excess": -0.008080690188031335,
-   "hit_rate": 0.5
+   "resolved": 3,
+   "mean_excess": -0.0013502760201512369,
+   "hit_rate": 0.6666666666666666
   },
   "F6-PS3_recortes_KRE": {
    "signals": 0,
@@ -276,13 +357,13 @@
    "hit_rate": null
   },
   "F6-PS5_escalada_XLE": {
-   "signals": 0,
+   "signals": 1,
    "resolved": 0,
    "mean_excess": null,
    "hit_rate": null
   },
   "F6-PS6_escalada_ITA": {
-   "signals": 0,
+   "signals": 1,
    "resolved": 0,
    "mean_excess": null,
    "hit_rate": null
@@ -343,10 +424,36 @@
     "questions": [
      "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
     ]
+   },
+   {
+    "date": "2026-12-10",
+    "jump": 0.10500000000000004,
+    "n_markets": 1,
+    "questions": [
+     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
+    ]
    }
   ],
-  "F3-PM4_escalada_GLD": [],
-  "F3-PM5_escalada_USO": [],
+  "F3-PM4_escalada_GLD": [
+   {
+    "date": "2026-12-10",
+    "jump": 0.31000000000000005,
+    "n_markets": 1,
+    "questions": [
+     "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+    ]
+   }
+  ],
+  "F3-PM5_escalada_USO": [
+   {
+    "date": "2026-12-10",
+    "jump": 0.31000000000000005,
+    "n_markets": 1,
+    "questions": [
+     "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+    ]
+   }
+  ],
   "F6-PS1_aranceles_XLI": [
    {
     "date": "2026-11-23",
@@ -383,6 +490,14 @@
    {
     "date": "2026-12-03",
     "jump": 0.125,
+    "n_markets": 1,
+    "questions": [
+     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "jump": 0.10500000000000004,
     "n_markets": 1,
     "questions": [
      "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
@@ -429,12 +544,38 @@
     "questions": [
      "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
     ]
+   },
+   {
+    "date": "2026-12-10",
+    "jump": 0.10500000000000004,
+    "n_markets": 1,
+    "questions": [
+     "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?"
+    ]
    }
   ],
   "F6-PS3_recortes_KRE": [],
   "F6-PS4_recortes_ITB": [],
-  "F6-PS5_escalada_XLE": [],
-  "F6-PS6_escalada_ITA": [],
+  "F6-PS5_escalada_XLE": [
+   {
+    "date": "2026-12-10",
+    "jump": 0.31000000000000005,
+    "n_markets": 1,
+    "questions": [
+     "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+    ]
+   }
+  ],
+  "F6-PS6_escalada_ITA": [
+   {
+    "date": "2026-12-10",
+    "jump": 0.31000000000000005,
+    "n_markets": 1,
+    "questions": [
+     "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs"
+    ]
+   }
+  ],
   "F6-PS7_recesion_XLP": [],
   "F6-PS8_recesion_XLU": []
  },
@@ -527,51 +668,51 @@
   "verdicts": {},
   "progress": {
    "F6-PS1_aranceles_XLI": {
-    "n": 2,
+    "n": 3,
     "weeks": 1,
-    "days": 27,
+    "days": 28,
     "ready": false
    },
    "F6-PS2_aranceles_FXI": {
-    "n": 2,
+    "n": 3,
     "weeks": 1,
-    "days": 27,
+    "days": 28,
     "ready": false
    },
    "F6-PS3_recortes_KRE": {
     "n": 0,
     "weeks": 0,
-    "days": 27,
+    "days": 28,
     "ready": false
    },
    "F6-PS4_recortes_ITB": {
     "n": 0,
     "weeks": 0,
-    "days": 27,
+    "days": 28,
     "ready": false
    },
    "F6-PS5_escalada_XLE": {
     "n": 0,
     "weeks": 0,
-    "days": 27,
+    "days": 28,
     "ready": false
    },
    "F6-PS6_escalada_ITA": {
     "n": 0,
     "weeks": 0,
-    "days": 27,
+    "days": 28,
     "ready": false
    },
    "F6-PS7_recesion_XLP": {
     "n": 0,
     "weeks": 0,
-    "days": 27,
+    "days": 28,
     "ready": false
    },
    "F6-PS8_recesion_XLU": {
     "n": 0,
     "weeks": 0,
-    "days": 27,
+    "days": 28,
     "ready": false
    }
   }
