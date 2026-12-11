@@ -1,70 +1,121 @@
 {
- "updated": "2026-12-10T10:39:08.666985+00:00",
- "markets": 1209,
- "with_history": 1195,
+ "updated": "2026-12-11T11:41:49.890863+00:00",
+ "markets": 1208,
+ "with_history": 0,
  "price_source": "yahoo",
  "assets": {
   "SPY": {
-   "since_start": -0.011255115961800843,
-   "last": 724.75,
-   "date": "2026-12-09"
+   "since_start": -0.04024556616643926,
+   "last": 703.5,
+   "date": "2026-12-10"
   },
   "TLT": {
-   "since_start": -0.00653558168163515,
-   "last": 81.06999969482422,
-   "date": "2026-12-09"
+   "since_start": -0.0006534272770220007,
+   "last": 81.55000305175781,
+   "date": "2026-12-10"
   },
   "GLD": {
-   "since_start": -0.06066739293124157,
-   "last": 352.7099914550781,
-   "date": "2026-12-09"
+   "since_start": -0.0994699634006867,
+   "last": 338.1400146484375,
+   "date": "2026-12-10"
   },
   "USO": {
-   "since_start": -0.0741515754356672,
-   "last": 137.22000122070312,
-   "date": "2026-12-09"
+   "since_start": -0.08015656396094717,
+   "last": 136.3300018310547,
+   "date": "2026-12-10"
   },
   "XLI": {
-   "since_start": 0.03760694629435979,
-   "last": 168.5800018310547,
-   "date": "2026-12-09"
+   "since_start": -6.151601379233984e-05,
+   "last": 162.4600067138672,
+   "date": "2026-12-10"
   },
   "FXI": {
-   "since_start": -0.10417857849788048,
-   "last": 31.299999237060547,
-   "date": "2026-12-09"
+   "since_start": -0.1156267649389785,
+   "last": 30.899999618530273,
+   "date": "2026-12-10"
   },
   "KRE": {
-   "since_start": -0.09901806492128562,
-   "last": 65.1500015258789,
-   "date": "2026-12-09"
+   "since_start": -0.1183791708975992,
+   "last": 63.75,
+   "date": "2026-12-10"
   },
   "ITB": {
-   "since_start": -0.041366666483596215,
-   "last": 94.55000305175781,
-   "date": "2026-12-09"
+   "since_start": -0.07847508951949511,
+   "last": 90.88999938964844,
+   "date": "2026-12-10"
   },
   "XLE": {
-   "since_start": 0.019308755574963588,
-   "last": 62.81999969482422,
-   "date": "2026-12-09"
+   "since_start": 0.0025961357234973725,
+   "last": 61.790000915527344,
+   "date": "2026-12-10"
   },
   "ITA": {
-   "since_start": 0.08647774683404208,
-   "last": 74.0,
-   "date": "2026-12-09"
+   "since_start": 0.06327995184217783,
+   "last": 72.41999816894531,
+   "date": "2026-12-10"
   },
   "XLP": {
-   "since_start": 0.0015342398865583196,
-   "last": 91.38999938964844,
-   "date": "2026-12-09"
+   "since_start": -0.01468489137414386,
+   "last": 89.91000366210938,
+   "date": "2026-12-10"
   },
   "XLU": {
-   "since_start": 0.009699815035633996,
-   "last": 43.720001220703125,
-   "date": "2026-12-09"
+   "since_start": -0.00969972693638843,
+   "last": 42.880001068115234,
+   "date": "2026-12-10"
   }
  },
- "errors": [],
- "n_errors": 0
+ "errors": [
+  "historial 516710: https://clob.polymarket.com/prices-history?market=104173557214744537570424345347: HTTP Error 410: Gone",
+  "historial 542935: https://clob.polymarket.com/prices-history?market=816902602083974497149685580696: HTTP Error 410: Gone",
+  "historial 609655: https://clob.polymarket.com/prices-history?market=100379208559626151022751801118: HTTP Error 410: Gone",
+  "historial 500741: https://clob.polymarket.com/prices-history?market=719992455753667398283604984153: HTTP Error 410: Gone",
+  "historial 508169: https://clob.polymarket.com/prices-history?market=661629258470629938470932999041: HTTP Error 410: Gone",
+  "historial 526837: https://clob.polymarket.com/prices-history?market=897399037556872141049926594329: HTTP Error 410: Gone",
+  "historial 540472: https://clob.polymarket.com/prices-history?market=742245187498113143012851356878: HTTP Error 410: Gone",
+  "historial 570382: https://clob.polymarket.com/prices-history?market=718512140400972454745581232232: HTTP Error 410: Gone",
+  "historial 540475: https://clob.polymarket.com/prices-history?market=962026256539064303788673616897: HTTP Error 410: Gone",
+  "historial 570388: https://clob.polymarket.com/prices-history?market=533577365186074573186596886363: HTTP Error 410: Gone",
+  "historial 576877: https://clob.polymarket.com/prices-history?market=520507462343426627229441646117: HTTP Error 410: Gone",
+  "historial 603227: https://clob.polymarket.com/prices-history?market=565386383513431988496164870607: HTTP Error 410: Gone",
+  "historial 542931: https://clob.polymarket.com/prices-history?market=491503102738258415993242866823: HTTP Error 410: Gone",
+  "historial 540474: https://clob.polymarket.com/prices-history?market=575615621081303062636448257935: HTTP Error 410: Gone",
+  "historial 544024: https://clob.polymarket.com/prices-history?market=106493585811920841479796590598: HTTP Error 410: Gone",
+  "historial 1192820: https://clob.polymarket.com/prices-history?market=768891401699552507961583500872: HTTP Error 410: Gone",
+  "historial 540476: https://clob.polymarket.com/prices-history?market=106462030065516399750487397911: HTTP Error 410: Gone",
+  "historial 540477: https://clob.polymarket.com/prices-history?market=563189065293982296453792984277: HTTP Error 410: Gone",
+  "historial 534919: https://clob.polymarket.com/prices-history?market=203792658287750665693765694674: HTTP Error 410: Gone",
+  "historial 554631: https://clob.polymarket.com/prices-history?market=822644032922580157727724840072: HTTP Error 410: Gone",
+  "historial 540473: https://clob.polymarket.com/prices-history?market=663101498491936374496201170192: HTTP Error 410: Gone",
+  "historial 542945: https://clob.polymarket.com/prices-history?market=202955929713640353138694228476: HTTP Error 410: Gone",
+  "historial 542932: https://clob.polymarket.com/prices-history?market=840216697093685932944425832717: HTTP Error 410: Gone",
+  "historial 570831: https://clob.polymarket.com/prices-history?market=797561970849028759743725181563: HTTP Error 410: Gone",
+  "historial 533851: https://clob.polymarket.com/prices-history?market=655704400561170775424638784941: HTTP Error 410: Gone",
+  "historial 654429: https://clob.polymarket.com/prices-history?market=546804125313663070064120391198: HTTP Error 410: Gone",
+  "historial 534922: https://clob.polymarket.com/prices-history?market=787136185609536939497095555028: HTTP Error 410: Gone",
+  "historial 528978: https://clob.polymarket.com/prices-history?market=975839466278757406412751559186: HTTP Error 410: Gone",
+  "historial 542944: https://clob.polymarket.com/prices-history?market=517761806528687454093051017498: HTTP Error 410: Gone",
+  "historial 521320: https://clob.polymarket.com/prices-history?market=114500001438292700917041335507: HTTP Error 410: Gone",
+  "historial 542936: https://clob.polymarket.com/prices-history?market=188958442428363407866387820958: HTTP Error 410: Gone",
+  "historial 570381: https://clob.polymarket.com/prices-history?market=302762000919266482787786543114: HTTP Error 410: Gone",
+  "historial 526836: https://clob.polymarket.com/prices-history?market=131550938181752024443605279253: HTTP Error 410: Gone",
+  "historial 542933: https://clob.polymarket.com/prices-history?market=236444417502183305715941420527: HTTP Error 410: Gone",
+  "historial 521318: https://clob.polymarket.com/prices-history?market=217585109029986333774723889637: HTTP Error 410: Gone",
+  "historial 692251: https://clob.polymarket.com/prices-history?market=354497031169706986265071771905: HTTP Error 410: Gone",
+  "historial 576876: https://clob.polymarket.com/prices-history?market=932362826581119791593201809992: HTTP Error 410: Gone",
+  "historial 534917: https://clob.polymarket.com/prices-history?market=900523177619700573997091889064: HTTP Error 410: Gone",
+  "historial 576878: https://clob.polymarket.com/prices-history?market=905166193904944578511602896112: HTTP Error 410: Gone",
+  "historial 576881: https://clob.polymarket.com/prices-history?market=538786878813722968406434044228: HTTP Error 410: Gone",
+  "historial 1192821: https://clob.polymarket.com/prices-history?market=460253640444148911326648397905: HTTP Error 410: Gone",
+  "historial 534916: https://clob.polymarket.com/prices-history?market=109308702662005286650263380145: HTTP Error 410: Gone",
+  "historial 538949: https://clob.polymarket.com/prices-history?market=411404168884213201892890098543: HTTP Error 410: Gone",
+  "historial 1006078: https://clob.polymarket.com/prices-history?market=639478839596413354510726957904: HTTP Error 410: Gone",
+  "historial 670098: https://clob.polymarket.com/prices-history?market=687393016354909543572046611628: HTTP Error 410: Gone",
+  "historial 570837: https://clob.polymarket.com/prices-history?market=513977878898610075749664224129: HTTP Error 410: Gone",
+  "historial 1228432: https://clob.polymarket.com/prices-history?market=104699530954109219501690418566: HTTP Error 410: Gone",
+  "historial 564442: https://clob.polymarket.com/prices-history?market=650569523012384997190488221200: HTTP Error 410: Gone",
+  "historial 1192826: https://clob.polymarket.com/prices-history?market=482537104831271232301900925435: HTTP Error 410: Gone",
+  "historial 528983: https://clob.polymarket.com/prices-history?market=994827849076035740010877251000: HTTP Error 410: Gone"
+ ],
+ "n_errors": 1208
 }

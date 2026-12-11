@@ -164,6 +164,36 @@
     "ret": 0.05804813945514625,
     "resolved_at": "2026-12-09T07:02:40.233430+00:00"
    }
+  },
+  {
+   "key": "F4-A1:1508355:0",
+   "code": "F4-A1",
+   "day": "2026-12-11",
+   "question": "P vs BQP proven equal or unequal by end of 2027?",
+   "slug": "p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
+   "bought": "todos los SÍ",
+   "price": 0.3197433333333333,
+   "cost": 0.9592299999999999,
+   "target": 1.0,
+   "edge": 0.04250284082024125,
+   "n_legs": 3,
+   "depth_usd": 576.32,
+   "augmented": true,
+   "legs": [
+    {
+     "id": "7588225",
+     "side": 0
+    },
+    {
+     "id": "7588231",
+     "side": 0
+    },
+    {
+     "id": "7588236",
+     "side": 0
+    }
+   ],
+   "outcome": null
   }
  ],
  "daily": [
@@ -718,29 +748,53 @@
      "median_half_spread": 0.0085
     }
    }
+  },
+  {
+   "day": "2026-12-11",
+   "universe": 4865,
+   "events_scanned": 258,
+   "arb_found": 1,
+   "median_cost_all_yes": 1.04556197,
+   "min_cost_all_yes": 0.9510901,
+   "median_cost_all_no_ratio": 1.016935,
+   "min_cost_all_no_ratio": 1.0001437133333333,
+   "spreads": {
+    ">=1M": {
+     "n": 360,
+     "median_half_spread": 0.0005000000000000004
+    },
+    "100k-1M": {
+     "n": 975,
+     "median_half_spread": 0.004999999999999999
+    },
+    "10k-100k": {
+     "n": 3530,
+     "median_half_spread": 0.008
+    }
+   }
   }
  ],
- "updated": "2026-12-10T10:39:08.666985+00:00",
- "universe": 5001,
+ "updated": "2026-12-11T11:41:49.890863+00:00",
+ "universe": 4865,
  "spreads": {
   ">=1M": {
-   "n": 365,
+   "n": 360,
    "median_half_spread": 0.0005000000000000004
   },
   "100k-1M": {
-   "n": 1022,
+   "n": 975,
    "median_half_spread": 0.004999999999999999
   },
   "10k-100k": {
-   "n": 3614,
-   "median_half_spread": 0.0085
+   "n": 3530,
+   "median_half_spread": 0.008
   }
  },
  "events_scanned": 258,
- "arb_found_today": 0,
+ "arb_found_today": 1,
  "summary": {
   "F4-A1": {
-   "trades": 4,
+   "trades": 5,
    "resolved": 1,
    "mean_ret": 0.05804813945514625,
    "win_rate": 1.0
