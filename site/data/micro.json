@@ -772,26 +772,50 @@
      "median_half_spread": 0.008
     }
    }
+  },
+  {
+   "day": "2026-12-12",
+   "universe": 4947,
+   "events_scanned": 260,
+   "arb_found": 0,
+   "median_cost_all_yes": 1.04259152,
+   "min_cost_all_yes": 0.94383715,
+   "median_cost_all_no_ratio": 1.0194175,
+   "min_cost_all_no_ratio": 1.00003977,
+   "spreads": {
+    ">=1M": {
+     "n": 365,
+     "median_half_spread": 0.0005000000000000004
+    },
+    "100k-1M": {
+     "n": 966,
+     "median_half_spread": 0.0049999999999999906
+    },
+    "10k-100k": {
+     "n": 3616,
+     "median_half_spread": 0.006999999999999999
+    }
+   }
   }
  ],
- "updated": "2026-12-11T11:41:49.890863+00:00",
- "universe": 4865,
+ "updated": "2026-12-12T11:55:57.473695+00:00",
+ "universe": 4947,
  "spreads": {
   ">=1M": {
-   "n": 360,
+   "n": 365,
    "median_half_spread": 0.0005000000000000004
   },
   "100k-1M": {
-   "n": 975,
-   "median_half_spread": 0.004999999999999999
+   "n": 966,
+   "median_half_spread": 0.0049999999999999906
   },
   "10k-100k": {
-   "n": 3530,
-   "median_half_spread": 0.008
+   "n": 3616,
+   "median_half_spread": 0.006999999999999999
   }
  },
- "events_scanned": 258,
- "arb_found_today": 1,
+ "events_scanned": 260,
+ "arb_found_today": 0,
  "summary": {
   "F4-A1": {
    "trades": 5,
