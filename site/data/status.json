@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-15T16:09:15.257940+00:00",
- "markets": 1214,
+ "updated": "2026-12-16T09:56:05.301835+00:00",
+ "markets": 1215,
  "with_history": 0,
  "price_source": "yahoo",
  "assets": {
   "SPY": {
-   "since_start": -0.04852661299347716,
-   "last": 697.4299926757812,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "TLT": {
-   "since_start": 0.009027468534470895,
-   "last": 82.33999633789062,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "GLD": {
-   "since_start": -0.10687370083491166,
-   "last": 335.3599853515625,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "USO": {
-   "since_start": -0.1257674822566781,
-   "last": 129.57000732421875,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "XLI": {
-   "since_start": -0.0019696394522952243,
-   "last": 162.14999389648438,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "FXI": {
-   "since_start": -0.11104749036253925,
-   "last": 31.059999465942383,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "KRE": {
-   "since_start": -0.14880374339404778,
-   "last": 61.54999923706055,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "ITB": {
-   "since_start": -0.09986818157170485,
-   "last": 88.77999877929688,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "XLE": {
-   "since_start": -0.05435668068731403,
-   "last": 58.279998779296875,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "ITA": {
-   "since_start": 0.06812508219157531,
-   "last": 72.75,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "XLP": {
-   "since_start": -0.024109555597174648,
-   "last": 89.05000305175781,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   },
   "XLU": {
-   "since_start": -0.026558839063381634,
-   "last": 42.150001525878906,
-   "date": "2026-12-14"
+   "since_start": NaN,
+   "last": NaN,
+   "date": "2026-12-15"
   }
  },
  "errors": [
@@ -117,5 +117,5 @@
   "historial 1192826: https://clob.polymarket.com/prices-history?market=482537104831271232301900925435: HTTP Error 410: Gone",
   "historial 528983: https://clob.polymarket.com/prices-history?market=994827849076035740010877251000: HTTP Error 410: Gone"
  ],
- "n_errors": 1214
+ "n_errors": 1215
 }
