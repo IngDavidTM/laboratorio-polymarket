@@ -567,49 +567,49 @@
    "F6-PS1_aranceles_XLI": {
     "n": 5,
     "weeks": 2,
-    "days": 40,
+    "days": 41,
     "ready": false
    },
    "F6-PS2_aranceles_FXI": {
     "n": 5,
     "weeks": 2,
-    "days": 40,
+    "days": 41,
     "ready": false
    },
    "F6-PS3_recortes_KRE": {
     "n": 0,
     "weeks": 0,
-    "days": 40,
+    "days": 41,
     "ready": false
    },
    "F6-PS4_recortes_ITB": {
     "n": 0,
     "weeks": 0,
-    "days": 40,
+    "days": 41,
     "ready": false
    },
    "F6-PS5_escalada_XLE": {
     "n": 1,
     "weeks": 1,
-    "days": 40,
+    "days": 41,
     "ready": false
    },
    "F6-PS6_escalada_ITA": {
     "n": 1,
     "weeks": 1,
-    "days": 40,
+    "days": 41,
     "ready": false
    },
    "F6-PS7_recesion_XLP": {
     "n": 0,
     "weeks": 0,
-    "days": 40,
+    "days": 41,
     "ready": false
    },
    "F6-PS8_recesion_XLU": {
     "n": 0,
     "weeks": 0,
-    "days": 40,
+    "days": 41,
     "ready": false
    }
   }
