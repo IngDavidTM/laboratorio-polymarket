@@ -964,25 +964,49 @@
      "median_half_spread": 0.0075
     }
    }
+  },
+  {
+   "day": "2026-12-24",
+   "universe": 4996,
+   "events_scanned": 258,
+   "arb_found": 0,
+   "median_cost_all_yes": 1.0434625800000001,
+   "min_cost_all_yes": 0.98265338,
+   "median_cost_all_no_ratio": 1.014437402,
+   "min_cost_all_no_ratio": 1.00034805,
+   "spreads": {
+    ">=1M": {
+     "n": 358,
+     "median_half_spread": 0.0005000000000000004
+    },
+    "100k-1M": {
+     "n": 952,
+     "median_half_spread": 0.003
+    },
+    "10k-100k": {
+     "n": 3686,
+     "median_half_spread": 0.006
+    }
+   }
   }
  ],
- "updated": "2026-12-23T02:44:41.539246+00:00",
- "universe": 4937,
+ "updated": "2026-12-24T02:51:53.377595+00:00",
+ "universe": 4996,
  "spreads": {
   ">=1M": {
-   "n": 355,
+   "n": 358,
    "median_half_spread": 0.0005000000000000004
   },
   "100k-1M": {
-   "n": 938,
-   "median_half_spread": 0.004
+   "n": 952,
+   "median_half_spread": 0.003
   },
   "10k-100k": {
-   "n": 3644,
-   "median_half_spread": 0.0075
+   "n": 3686,
+   "median_half_spread": 0.006
   }
  },
- "events_scanned": 257,
+ "events_scanned": 258,
  "arb_found_today": 0,
  "summary": {
   "F4-A1": {
