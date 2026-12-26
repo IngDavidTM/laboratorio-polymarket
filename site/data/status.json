@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T02:42:31.397632+00:00",
- "markets": 1203,
+ "updated": "2026-12-26T02:31:23.777553+00:00",
+ "markets": 1204,
  "with_history": 0,
  "price_source": "yahoo",
  "assets": {
@@ -117,5 +117,5 @@
   "historial 1192826: https://clob.polymarket.com/prices-history?market=482537104831271232301900925435: HTTP Error 410: Gone",
   "historial 528983: https://clob.polymarket.com/prices-history?market=994827849076035740010877251000: HTTP Error 410: Gone"
  ],
- "n_errors": 1203
+ "n_errors": 1204
 }
